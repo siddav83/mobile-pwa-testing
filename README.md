@@ -247,4 +247,4 @@ MIT
 
 ---
 
-**Happy Testing! 🚀**
+**Happy Testing Devs and Tester! 🚀**
