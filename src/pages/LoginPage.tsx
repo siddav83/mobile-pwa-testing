@@ -17,7 +17,7 @@ const LoginPage = () => {
         <label htmlFor="email" >
             email
             </label> 
-            <input id="email" data-test-id="email"
+            <input id="email" data-testid="email"
             value={emailValue}
          onChange={(e)=>setEmailValue(e.target.value)}/>
         </div>
@@ -34,9 +34,11 @@ const LoginPage = () => {
       data-testid="submit" 
       onClick={()=>onSubmit(emailValue,passwordValue)}>submit
       </button>
-      </div>
+      </div >
+      {'email' in data && typeof data.email === 'string' && (
+        <p data-testid="welcome-message">Welcome, {data.email}!</p>
+      )}
     </div>
   )
 }
-
 export default LoginPage
